@@ -56,7 +56,7 @@ El plan operativo de 48h ya existe en `docs/PLAN_48H.md`. Este spec NO lo reempl
 
 1. **Video de 3 minutos** grabado, con voz en off y screen recording del demo. Este es el cambio crítico vs el plan original, que asumía pitch en vivo.
 2. **Deck/slides en PDF** (8 slides, base en `docs/PITCH.md`).
-3. **Documento escrito** (1-2 páginas, formato libre).
+3. **Documento escrito** (1 página máxima, formato libre — insurance por si la plataforma de entrega lo pide; rúbrica no lo exige).
 4. **URL pública del demo** desplegado y funcionando.
 5. **Repo GitHub público** con README claro.
 
@@ -110,7 +110,7 @@ El plan original asume pitch en vivo. Con video grabado como entregable principa
 - Deploy frontend Vercel + backend Railway (sin cambio).
 - Mobile responsive (sin cambio, cortable).
 - Deck PDF 8 slides (sin cambio, ahora entregable formal).
-- Borrador del documento escrito (1-2 páginas). Estructura sugerida: problema → solución → caso ancla → metodología → demo → equipo. ~1h de trabajo.
+- Borrador del documento escrito (1 página máxima — insurance, rúbrica no lo exige). Estructura sugerida: problema → solución → caso ancla → métricas. ~30 min.
 
 ### Bloque 7 (H42-H46) — Grabación + edición video + cierre documento
 
@@ -155,10 +155,23 @@ El plan original asume pitch en vivo. Con video grabado como entregable principa
 5. Animaciones secundarias.
 6. Documento escrito a 1 página en lugar de 2.
 
-## Pendientes que se cierran al inicio del Bloque 0
+## Confirmaciones desde la rúbrica oficial
 
-- Confirmar formato exacto y longitud máxima del documento escrito según la rúbrica oficial del hackathon. Si la rúbrica difiere de lo asumido aquí (1-2 páginas formato libre), actualizar Bloque 6 antes de empezar.
-- Confirmar plataforma de entrega del paquete (URL del formulario, formato de subida, deadline exacto en horario local).
+Rúbrica procesada el 2026-05-16. Detalle en `docs/superpowers/notes/2026-05-16-rubrica-confirmaciones.md`. Resumen:
+
+- **5 criterios con pesos:** Impacto social 30%, Moonshot 20%, Complejidad técnica 20%, Factor de novedad 15%, Listo para usar 15%.
+- **Documento escrito:** la rúbrica NO lo exige. **Decisión:** reducir a 1 página máxima como insurance si la plataforma lo pide. Ahorra ~1h del Bloque 6.
+- **Plataforma de entrega + deadline exacto:** la rúbrica no menciona la plataforma. **PENDIENTE ABIERTO:** ubicar el link/formulario antes de H46. Si para H40 no está, escalar a la organización del hackathon.
+- **"Listo para usar" (15%) implica que los jueces probablemente prueben la URL en vivo desde su dispositivo.** Eleva:
+  - URL pública estable a inversión adicional (probar desde dispositivo externo es obligatorio en Bloque 8).
+  - Demo intuitivo sin instrucciones a prioridad del pulido en Bloque 5.
+  - Probabilidad de que mobile responsive sí pese (jueces pueden probar en celular). Mantener nice-to-have pero defenderlo si sobra tiempo.
+- **"Moonshot" (20%):** el guión del video debe enfatizar el salto cuantitativo del antes/después. Anotado para Bloque 5.
+- **"Complejidad técnica" (20%) — "¿Es más que solo prompting?":** defender el pipeline Sentinel-5P + H3 + PostGIS + índice de riesgo, no solo las llamadas a Claude. Si Plan B EE se activa, marcar datos sintéticos como demo y argumentar la complejidad con el resto del pipeline.
+
+## Pendientes que se cierran durante la ejecución
+
+- **Plataforma de entrega + deadline exacto:** ver arriba. Ubicar antes de H46.
 
 ## Mantra operativo
 
