@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+.env
+.env.local
+*.pyc
+.venv
+.next
+data/
+notebooks/.ipynb_checkpoints/
+airelibre-setup.zip
+{docs,backend,frontend,data-pipeline,prompts}/
